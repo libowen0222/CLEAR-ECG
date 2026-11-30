@@ -151,7 +151,7 @@ part of this package.
 
 ```bibtex
 @article{li2026clear,
-  author  = {Li, Bowen and Lu, Yu and Deng, Qingrui and Hao, Zhengyang and Wu, Liangyu},
+  author  = {Li, Bowen and Lu, Yu and Deng, Qingrui and Wu, Liangyu and Hao, Zhengyang},
   title   = {{CLEAR}: A Causal, Lightweight, and Explainable Artifact Removal
              Framework for Wearable {ECG} Monitoring},
   journal = {IEEE Journal of Biomedical and Health Informatics},
