@@ -149,6 +149,8 @@ part of this package.
 
 ## Citation
 
+BibTeX entry and machine-readable metadata:
+
 ```bibtex
 @article{li2026clear,
   author  = {Li, Bowen and Lu, Yu and Deng, Qingrui and Wu, Liangyu and Hao, Zhengyang},
@@ -162,5 +164,8 @@ part of this package.
 
 ## License
 
-The code is released for academic research use. Third-party datasets follow their
-original PhysioNet terms; BUT QDB may require a data-use agreement.
+Released under the MIT License; see [LICENSE](LICENSE). Machine-readable citation
+metadata is provided in [CITATION.cff](CITATION.cff).
+
+Third-party datasets follow their original PhysioNet terms; BUT QDB may require a
+data-use agreement.

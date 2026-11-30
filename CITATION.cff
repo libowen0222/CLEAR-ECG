@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed below."
+type: software
+title: >-
+  CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for
+  Wearable ECG Monitoring
+abstract: >-
+  Reference implementation utilities for constructing the CLEAR benchmark:
+  patient-level splitting, noise mixing, four-view contamination expansion, and
+  the evaluation metrics used in the companion manuscript.
+authors:
+  - family-names: Li
+    given-names: Bowen
+    orcid: "https://orcid.org/0009-0001-2277-8652"
+  - family-names: Lu
+    given-names: Yu
+  - family-names: Deng
+    given-names: Qingrui
+    orcid: "https://orcid.org/0009-0007-9214-5096"
+  - family-names: Wu
+    given-names: Liangyu
+    orcid: "https://orcid.org/0009-0009-2264-9138"
+  - family-names: Hao
+    given-names: Zhengyang
+    orcid: "https://orcid.org/0009-0008-8164-0662"
+repository-code: "https://github.com/libowen0222/CLEAR-ECG"
+url: "https://github.com/libowen0222/CLEAR-ECG"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-30
+keywords:
+  - electrocardiography
+  - artifact removal
+  - causal neural network
+  - wearable monitoring
+  - signal quality
