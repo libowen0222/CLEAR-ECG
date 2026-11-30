@@ -1,0 +1,53 @@
+seed: 0
+
+segment_len_s: 10
+local_noise:
+  types: [EM, MA]
+  dur_range_s: [2.0, 6.0]
+global_noise: [BW]
+combinations:
+  - [MA]
+  - [EM]
+  - [BW]
+  - [BW, MA]
+  - [BW, EM]
+  - [MA, EM]
+  - [BW, MA, EM]
+combo_probs: [0.3333333333333333, 0.3333333333333333, 0.06666666666666667, 0.06666666666666667, 0.06666666666666667, 0.06666666666666667, 0.06666666666666667]
+amp_jitter: [0.7, 1.5]
+clean_preserve_frac: 0.15
+
+augment:
+  enabled: true
+  powerline:
+    freqs_hz: [50, 60]
+    harmonics: 3
+    prob: 0.15
+  burst:
+    prob: 0.10
+    dur_range_s: [0.05, 0.5]
+  electrode_pop:
+    prob: 0.08
+  saturation:
+    prob: 0.08
+  packet_loss:
+    prob: 0.10
+    dur_range_s: [0.05, 0.3]
+  time_varying_snr:
+    prob: 0.20
+
+metadata_fields:
+  - sample_id
+  - patient_id
+  - record
+  - lead
+  - split
+  - noise_type
+  - artifact_mask
+  - snr_in_db
+  - snr_target_db
+  - snr_actual_db
+  - quality_label
+  - clean_preserved
+  - seed
+  - client_id

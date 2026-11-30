@@ -1,0 +1,37 @@
+dataset: ptb-xl
+
+raw_dir: data/raw/ptb-xl
+records_index: data/raw/ptb-xl/records.csv
+
+sampling:
+  target_fs: 360
+  source_fs: 500
+
+preprocess:
+  bandpass: [1.0, 45.0]
+  bandpass_order: 2
+  scaling: robust
+  robust:
+    mad_scale: 1.4826
+    clip: 5.0
+    stats_source: record
+  quality_flags:
+    saturation_thresh: 0.98
+    flatline_len_s: 0.5
+    dropout_thresh: 0.5
+
+leads:
+  main: II
+  aux: [II, V1, V5]
+  heldout: V1
+
+split:
+  ratios: [0.70, 0.15, 0.15]
+  seeds: [0, 1, 2, 3, 4]
+  manifest_path: data/processed/split_manifest.json
+
+noise:
+  library_dir: data/noise
+  sources:
+    mitbih_nst: data/raw/mitbih-nst
+  snr_in_test: [0, 5, 7, 10]

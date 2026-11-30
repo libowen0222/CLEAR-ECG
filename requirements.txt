@@ -1,0 +1,14 @@
+# Python 3.11. Direct dependencies used and validated in this project.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+torch==2.15.0
+PyYAML==6.0.4
+tqdm==4.70.1
+neurokit2==0.3.0
+PyWavelets==1.9.0
+wfdb==5.0.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+onnx==1.23.2
+onnxruntime==1.32.0
